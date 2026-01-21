@@ -1,0 +1,9 @@
+package ru.sochasapps.happycactus.domain.usescase
+
+import ru.sochasapps.happycactus.domain.repository.CactusRepository
+
+class WaterCactusUseCase(
+    private val repository: CactusRepository
+) {
+    suspend operator fun invoke() = repository.waterCactus()
+}
